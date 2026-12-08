@@ -4,7 +4,7 @@
 ## AIM:
 
 To develop a simple application for RunTime Permission in Android Studio.
-
+ 
 ## EQUIPMENTS REQUIRED:
 
 Android Studio(Min.required Giraffe)
